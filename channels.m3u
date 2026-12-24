@@ -1,0 +1,51 @@
+#EXTM3U x-tvg-url="https://i.mjh.nz/au/Sydney/epg.xml" url-tvg="https://i.mjh.nz/au/Sydney/epg.xml"
+#EXTINF:-1 tvg-id="22" tvg-name="NHK World Japan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/NHK_World.svg" tvg-chno="22" group-title="CS",NHK World Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="23" tvg-name="Channel News Asia (CNA)" tvg-logo="https://i.mjh.nz/.images/channel-news-asia.png" tvg-chno="23" group-title="World",Channel News Asia (CNA)
+https://i.mjh.nz/.r/channel-news-asia.m3u8
+#EXTINF:-1 tvg-id="24" tvg-name="DW English" tvg-logo="https://www.dw.com/images/icons/favicon-540x540.png" tvg-chno="24" group-title="World",DW English
+https://i.mjh.nz/.r/dw-news.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="ABC TV" tvg-logo="https://i.mjh.nz/.images/abc-nsw.png" tvg-chno="28" group-title="Sydney",ABC TV
+https://c.mjh.nz/abc-nsw.m3u8
+#EXTINF:-1 tvg-id="29" tvg-name="ABC NEWS" tvg-logo="https://i.mjh.nz/.images/abc-news.png" tvg-chno="29" group-title="Au",ABC NEWS
+https://c.mjh.nz/abc-news.m3u8
+#EXTINF:-1 tvg-id="30" tvg-name="SBS" tvg-logo="https://image.pr.sbsod.com/b073959a-a63e-5b6a-a05a-157d615a4b8c" tvg-chno="30" group-title="Au",SBS
+https://i.mjh.nz/.r/sbs-sbst.m3u8
+#EXTINF:-1 tvg-id="31" tvg-name="SBS VICELAND" tvg-logo="https://image.pr.sbsod.com/22f3c441-e7fd-565e-96bc-39b881c39500" tvg-chno="31" group-title="Au",SBS VICELAND
+https://i.mjh.nz/.r/sbs-2syd.m3u8
+#EXTINF:-1 tvg-id="32" tvg-name="SBS World Movies" tvg-logo="https://image.pr.sbsod.com/cc42ae9e-0e64-5bc3-8c71-6f23f42610fb" tvg-chno="32" group-title="Au",SBS World Movies
+https://i.mjh.nz/.r/sbs-4syd.m3u8
+#EXTINF:-1 tvg-id="33" tvg-name="SBS Food" tvg-logo="https://image.pr.sbsod.com/336c48bb-129d-5348-9d2f-63ab4fe6d493" tvg-chno="33" group-title="Au",SBS Food
+https://i.mjh.nz/.r/sbs-3syd.m3u8
+#EXTINF:-1 tvg-id="71" tvg-name="Seven" tvg-logo="https://api.tvapi.com.au/v1/data/appconfig/p8/images/7_Channel_Logo.png" tvg-chno="71" group-title="Sydney",Seven
+https://i.mjh.nz/.r/seven-syd.m3u8
+#EXTINF:-1 tvg-id="72" tvg-name="7two" tvg-logo="https://staging.tvapi.com.au/images/shelf/7two.png" tvg-chno="72" group-title="Sydney",7two
+https://i.mjh.nz/.r/7two-syd.m3u8
+#EXTINF:-1 tvg-id="74" tvg-name="7mate" tvg-logo="https://api.tvapi.com.au/v1/data/appconfig/p8/images/7mate_Channel_Logo.png" tvg-chno="74" group-title="Sydney",7mate
+https://i.mjh.nz/.r/7mate-syd.m3u8
+#EXTINF:-1 tvg-id="76" tvg-name="7flix" tvg-logo="https://staging.tvapi.com.au/images/shelf/7flix.png" tvg-chno="76" group-title="Sydney",7flix
+https://i.mjh.nz/.r/7flix-syd.m3u8
+#EXTINF:-1 tvg-id="91" tvg-name="Channel 9" tvg-logo="https://imageresizer.static9.net.au/lx1XIWcrYZRtnfJOqvxNn9CshDI=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F09%2F630608%2F9nine-1.png" tvg-chno="91" group-title="Sydney",Channel 9
+https://i.mjh.nz/.r/channel-9-nsw.m3u8
+#EXTINF:-1 tvg-id="92" tvg-name="9Gem" tvg-logo="https://imageresizer.static9.net.au/d00389KKc5T4o5isRaDE9Pl9DWk=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F08%2F620929%2F9gem-1.png" tvg-chno="92" group-title="Sydney",9Gem
+https://i.mjh.nz/.r/gem-nsw.m3u8
+#EXTINF:-1 tvg-id="93" tvg-name="9Go!" tvg-logo="https://imageresizer.static9.net.au/fcTwzkAJT4q81emfp2kYkgoxlDA=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F03%2F574470%2F9go.png" tvg-chno="93" group-title="Sydney",9Go!
+https://i.mjh.nz/.r/go-nsw.m3u8
+#EXTINF:-1 tvg-id="910" tvg-name="Channel 10" tvg-logo="https://10play.com.au/ip/s3/2025/06/25/b18ae76555d114f7bfaf1c3bfa43dd3f-1384577.png" tvg-chno="910" group-title="Sydney",Channel 10
+https://i.mjh.nz/.r/10-nsw.m3u8
+#EXTINF:-1 tvg-id="911" tvg-name="Bloomberg TV" tvg-logo="https://i.mjh.nz/.images/bloomberg-tv.png" tvg-chno="911" group-title="Au",Bloomberg TV
+https://i.mjh.nz/.r/bloomberg-tv.m3u8
+#EXTINF:-1 tvg-id="912" tvg-name="Al Jazeera" tvg-logo="https://i.mjh.nz/.images/al-jazeera.png" tvg-chno="912" group-title="World",Al Jazeera
+https://i.mjh.nz/.r/al-jazeera.m3u8
+#EXTINF:-1 tvg-id="913" tvg-name="BBC News" tvg-logo="https://i.mjh.nz/.images/bbc-news.png" tvg-chno="913" group-title="World",BBC News
+https://i.mjh.nz/.r/bbc-news.m3u8
+#EXTINF:-1 tvg-id="914" tvg-name="CBS News" tvg-logo="https://zap2it.tmsimg.com/assets/s104846_ll_h15_ad.png" tvg-chno="914" group-title="World",CBS News
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1 tvg-id="915" tvg-name="NBC News Now" tvg-logo="https://zap2it.tmsimg.com/assets/s114174_ll_h15_af.png" tvg-chno="915" group-title="World",NBC News Now
+https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+#EXTINF:-1 tvg-id="916" tvg-name="CNN International" tvg-logo="https://zap2it.tmsimg.com/assets/s10146_ll_h15_ac.png" tvg-chno="916" group-title="World",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586497/cnngo/cnni/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-id="918" tvg-name="euronews" tvg-logo="https://image.pr.sbsod.com/60e599d9-82ed-5eac-b51c-7c23a9bb0c55" tvg-chno="918" group-title="Au",euronews
+https://i.mjh.nz/.r/sbs-euronews.m3u8
+#EXTINF:-1 tvg-id="919" tvg-name="Reuters Now" tvg-logo="https://i.imgur.com/AbvCnoH.png" tvg-chno="919" group-title="World",Reuters Now
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
